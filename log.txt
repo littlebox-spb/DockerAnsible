@@ -1788,3 +1788,4 @@ logger=plugin.installer t=2025-10-02T15:32:28.91837863Z level=info msg="Installi
 logger=installer.fs t=2025-10-02T15:32:29.403487112Z level=info msg="Downloaded and extracted grafana-exploretraces-app v1.1.4 zip successfully to /var/lib/grafana/plugins/grafana-exploretraces-app"
 logger=plugins.registration t=2025-10-02T15:32:29.572115029Z level=info msg="Plugin registered" pluginId=grafana-exploretraces-app
 logger=plugin.backgroundinstaller t=2025-10-02T15:32:29.572178522Z level=info msg="Plugin successfully installed" pluginId=grafana-exploretraces-app version= duration=2.850257064s
+
